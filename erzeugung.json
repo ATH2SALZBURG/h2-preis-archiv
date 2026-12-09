@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-08T18:10:49.2214467Z",
+  "aktualisiert": "2026-12-09T03:42:28.3916304Z",
   "quelle": "Energy-Charts (Fraunhofer ISE) public_power, Gebotszone AT",
   "tage": [
     {
@@ -22970,6 +22970,32 @@
           "unix": 1796737500,
           "oeko": 0.2761,
           "residual": null
+        }
+      ]
+    },
+    {
+      "datum": "2026-12-09",
+      "n": 4,
+      "werte": [
+        {
+          "unix": 1796770800,
+          "oeko": 0.3347,
+          "residual": 1703.2
+        },
+        {
+          "unix": 1796771700,
+          "oeko": 0.3345,
+          "residual": 1684.8
+        },
+        {
+          "unix": 1796772600,
+          "oeko": 0.3388,
+          "residual": 1580.4
+        },
+        {
+          "unix": 1796773500,
+          "oeko": 0.3013,
+          "residual": 1861.6
         }
       ]
     }
