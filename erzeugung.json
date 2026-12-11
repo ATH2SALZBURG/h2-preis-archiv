@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-10T09:30:29.8643354Z",
+  "aktualisiert": "2026-12-11T05:49:42.3399229Z",
   "quelle": "Energy-Charts (Fraunhofer ISE) public_power, Gebotszone AT",
   "tage": [
     {
@@ -23552,6 +23552,72 @@
           "unix": 1796888700,
           "oeko": 0.2121,
           "residual": 6678.4
+        }
+      ]
+    },
+    {
+      "datum": "2026-12-11",
+      "n": 12,
+      "werte": [
+        {
+          "unix": 1796943600,
+          "oeko": 0.1967,
+          "residual": 5342.8
+        },
+        {
+          "unix": 1796944500,
+          "oeko": 0.2028,
+          "residual": 5191.2
+        },
+        {
+          "unix": 1796945400,
+          "oeko": 0.2049,
+          "residual": 5138.4
+        },
+        {
+          "unix": 1796946300,
+          "oeko": 0.2103,
+          "residual": 5004.0
+        },
+        {
+          "unix": 1796947200,
+          "oeko": 0.2213,
+          "residual": 4785.6
+        },
+        {
+          "unix": 1796948100,
+          "oeko": 0.2204,
+          "residual": 4768.8
+        },
+        {
+          "unix": 1796949000,
+          "oeko": 0.2237,
+          "residual": 4681.2
+        },
+        {
+          "unix": 1796949900,
+          "oeko": 0.2323,
+          "residual": 4551.6
+        },
+        {
+          "unix": 1796950800,
+          "oeko": 0.2327,
+          "residual": 4568.8
+        },
+        {
+          "unix": 1796951700,
+          "oeko": 0.229,
+          "residual": 4711.6
+        },
+        {
+          "unix": 1796952600,
+          "oeko": 0.2367,
+          "residual": 4437.6
+        },
+        {
+          "unix": 1796953500,
+          "oeko": 0.2357,
+          "residual": 4599.6
         }
       ]
     }
