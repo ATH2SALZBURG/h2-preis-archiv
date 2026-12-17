@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-17T05:43:58.4901827Z",
+  "aktualisiert": "2026-12-17T12:54:48.3275616Z",
   "quelle": "Energy-Charts (Fraunhofer ISE) public_power, Gebotszone AT",
   "tage": [
     {
@@ -25083,7 +25083,7 @@
     },
     {
       "datum": "2026-12-17",
-      "n": 17,
+      "n": 49,
       "werte": [
         {
           "unix": 1797462000,
@@ -25107,22 +25107,22 @@
         },
         {
           "unix": 1797465600,
-          "oeko": 0.1545,
+          "oeko": 0.154,
           "residual": 6024.4
         },
         {
           "unix": 1797466500,
-          "oeko": 0.154,
+          "oeko": 0.1536,
           "residual": 5974.4
         },
         {
           "unix": 1797467400,
-          "oeko": 0.1547,
+          "oeko": 0.1541,
           "residual": 5914.4
         },
         {
           "unix": 1797468300,
-          "oeko": 0.1572,
+          "oeko": 0.1566,
           "residual": 5828.8
         },
         {
@@ -25132,42 +25132,202 @@
         },
         {
           "unix": 1797470100,
-          "oeko": 0.1596,
+          "oeko": 0.1606,
           "residual": 5795.6
         },
         {
           "unix": 1797471000,
-          "oeko": 0.1672,
+          "oeko": 0.1628,
           "residual": 5739.6
         },
         {
           "unix": 1797471900,
-          "oeko": 0.169,
-          "residual": 5699.2
+          "oeko": 0.1634,
+          "residual": 5707.2
         },
         {
           "unix": 1797472800,
-          "oeko": 0.4563,
-          "residual": null
+          "oeko": 0.1646,
+          "residual": 5732.8
         },
         {
           "unix": 1797473700,
-          "oeko": 0.4525,
-          "residual": null
+          "oeko": 0.1631,
+          "residual": 5777.2
         },
         {
           "unix": 1797474600,
-          "oeko": 0.4569,
-          "residual": null
+          "oeko": 0.1638,
+          "residual": 5787.2
         },
         {
           "unix": 1797475500,
-          "oeko": 0.4486,
-          "residual": null
+          "oeko": 0.1624,
+          "residual": 5816.4
         },
         {
           "unix": 1797476400,
-          "oeko": 0.4817,
+          "oeko": 0.1632,
+          "residual": 5889.6
+        },
+        {
+          "unix": 1797477300,
+          "oeko": 0.1605,
+          "residual": 5978.0
+        },
+        {
+          "unix": 1797478200,
+          "oeko": 0.156,
+          "residual": 6086.8
+        },
+        {
+          "unix": 1797479100,
+          "oeko": 0.1554,
+          "residual": 6195.2
+        },
+        {
+          "unix": 1797480000,
+          "oeko": 0.1516,
+          "residual": 6423.2
+        },
+        {
+          "unix": 1797480900,
+          "oeko": 0.145,
+          "residual": 6665.6
+        },
+        {
+          "unix": 1797481800,
+          "oeko": 0.1416,
+          "residual": 6941.6
+        },
+        {
+          "unix": 1797482700,
+          "oeko": 0.1495,
+          "residual": 7179.6
+        },
+        {
+          "unix": 1797483600,
+          "oeko": 0.141,
+          "residual": 7580.4
+        },
+        {
+          "unix": 1797484500,
+          "oeko": 0.1423,
+          "residual": 7905.2
+        },
+        {
+          "unix": 1797485400,
+          "oeko": 0.1494,
+          "residual": 8166.8
+        },
+        {
+          "unix": 1797486300,
+          "oeko": 0.1479,
+          "residual": 8420.0
+        },
+        {
+          "unix": 1797487200,
+          "oeko": 0.1392,
+          "residual": 8632.0
+        },
+        {
+          "unix": 1797488100,
+          "oeko": 0.1436,
+          "residual": 8842.4
+        },
+        {
+          "unix": 1797489000,
+          "oeko": 0.1422,
+          "residual": 8976.8
+        },
+        {
+          "unix": 1797489900,
+          "oeko": 0.1438,
+          "residual": 9090.4
+        },
+        {
+          "unix": 1797490800,
+          "oeko": 0.1373,
+          "residual": 9268.0
+        },
+        {
+          "unix": 1797491700,
+          "oeko": 0.1376,
+          "residual": 9311.2
+        },
+        {
+          "unix": 1797492600,
+          "oeko": 0.1384,
+          "residual": 9300.4
+        },
+        {
+          "unix": 1797493500,
+          "oeko": 0.1334,
+          "residual": 9297.2
+        },
+        {
+          "unix": 1797494400,
+          "oeko": 0.136,
+          "residual": 9226.8
+        },
+        {
+          "unix": 1797495300,
+          "oeko": 0.1365,
+          "residual": 9194.0
+        },
+        {
+          "unix": 1797496200,
+          "oeko": 0.1384,
+          "residual": 9150.0
+        },
+        {
+          "unix": 1797497100,
+          "oeko": 0.1395,
+          "residual": 9064.0
+        },
+        {
+          "unix": 1797498000,
+          "oeko": 0.137,
+          "residual": 8976.8
+        },
+        {
+          "unix": 1797498900,
+          "oeko": 0.1385,
+          "residual": 8946.4
+        },
+        {
+          "unix": 1797499800,
+          "oeko": 0.397,
+          "residual": null
+        },
+        {
+          "unix": 1797500700,
+          "oeko": 0.399,
+          "residual": null
+        },
+        {
+          "unix": 1797501600,
+          "oeko": 0.4064,
+          "residual": null
+        },
+        {
+          "unix": 1797502500,
+          "oeko": 0.4079,
+          "residual": null
+        },
+        {
+          "unix": 1797503400,
+          "oeko": 0.1788,
+          "residual": null
+        },
+        {
+          "unix": 1797504300,
+          "oeko": 0.4191,
+          "residual": null
+        },
+        {
+          "unix": 1797505200,
+          "oeko": 0.4269,
           "residual": null
         }
       ]
