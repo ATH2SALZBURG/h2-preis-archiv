@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2027-01-01T23:37:57.9269402Z",
+  "aktualisiert": "2027-01-02T06:01:57.7316820Z",
   "quelle": "Energy-Charts (Fraunhofer ISE) public_power, Gebotszone AT",
   "tage": [
     {
@@ -29199,6 +29199,97 @@
           "unix": 1798814700,
           "oeko": 0.3441,
           "residual": 4270.8
+        }
+      ]
+    },
+    {
+      "datum": "2027-01-02",
+      "n": 17,
+      "werte": [
+        {
+          "unix": 1798844400,
+          "oeko": 0.4089,
+          "residual": 2468.0
+        },
+        {
+          "unix": 1798845300,
+          "oeko": 0.4176,
+          "residual": 2367.2
+        },
+        {
+          "unix": 1798846200,
+          "oeko": 0.4209,
+          "residual": 2329.2
+        },
+        {
+          "unix": 1798847100,
+          "oeko": 0.4243,
+          "residual": 2233.6
+        },
+        {
+          "unix": 1798848000,
+          "oeko": 0.4148,
+          "residual": 2165.2
+        },
+        {
+          "unix": 1798848900,
+          "oeko": 0.4224,
+          "residual": 2123.6
+        },
+        {
+          "unix": 1798849800,
+          "oeko": 0.4281,
+          "residual": 2088.0
+        },
+        {
+          "unix": 1798850700,
+          "oeko": 0.4227,
+          "residual": 2027.2
+        },
+        {
+          "unix": 1798851600,
+          "oeko": 0.4266,
+          "residual": 2036.8
+        },
+        {
+          "unix": 1798852500,
+          "oeko": 0.4223,
+          "residual": 2065.2
+        },
+        {
+          "unix": 1798853400,
+          "oeko": 0.4252,
+          "residual": 2036.4
+        },
+        {
+          "unix": 1798854300,
+          "oeko": 0.4203,
+          "residual": 2084.0
+        },
+        {
+          "unix": 1798855200,
+          "oeko": 0.4022,
+          "residual": 2254.8
+        },
+        {
+          "unix": 1798856100,
+          "oeko": 0.3963,
+          "residual": 2308.0
+        },
+        {
+          "unix": 1798857000,
+          "oeko": 0.3875,
+          "residual": 2357.6
+        },
+        {
+          "unix": 1798857900,
+          "oeko": 0.39,
+          "residual": 2364.8
+        },
+        {
+          "unix": 1798858800,
+          "oeko": 0.3907,
+          "residual": 2466.0
         }
       ]
     }
